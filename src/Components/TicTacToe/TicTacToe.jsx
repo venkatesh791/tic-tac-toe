@@ -72,10 +72,14 @@ const TicTacToe = () => {
     setLock(false);
     data = ["", "", "", "", "", "", "", "", ""];
     titleRef.current.innerHTML = "Tic Tac Toe In <span>React</span>";
-    box_array.map((e) => {
-      return (e.current.innerHTML = "");
+
+    box_array.forEach((e) => {
+      if (e.current) {
+        e.current.innerHTML = "";
+      }
     });
   };
+
 
   return (
     <div className="container">
